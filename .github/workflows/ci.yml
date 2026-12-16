@@ -20,14 +20,23 @@ jobs:
       fail-fast: false
       matrix:
         os: [ ubuntu-latest ]
-        php: [ '7.4' ]
-        mediawiki: [ REL1_35, REL1_37, REL1_38, REL1_39, master ]
+        php: [ '8.3' ]
+        mediawiki: [ REL1_43, REL1_47, master ]
         include:
           - os: ubuntu-latest
             php: '8.1'
-            mediawiki: REL1_39
+            mediawiki: REL1_43
+        include:
           - os: ubuntu-latest
-            php: '8.1'
+            php: '8.2'
+            mediawiki: REL1_43
+        include:
+          - os: ubuntu-latest
+            php: '8.4'
+            mediawiki: REL1_47
+        include:
+          - os: ubuntu-latest
+            php: '8.4'
             mediawiki: master
     steps:
       - name: Setup PHP
@@ -63,14 +72,23 @@ jobs:
       fail-fast: false
       matrix:
         os: [ ubuntu-latest ]
-        php: [ '7.4' ]
-        mediawiki: [ REL1_35, REL1_37, REL1_38, REL1_39, master ]
+        php: [ '8.3' ]
+        mediawiki: [ REL1_43, REL1_47, master ]
         include:
           - os: ubuntu-latest
             php: '8.1'
-            mediawiki: REL1_39
+            mediawiki: REL1_43
+        include:
           - os: ubuntu-latest
-            php: '8.1'
+            php: '8.2'
+            mediawiki: REL1_43
+        include:
+          - os: ubuntu-latest
+            php: '8.4'
+            mediawiki: REL1_47
+        include:
+          - os: ubuntu-latest
+            php: '8.4'
             mediawiki: master
     steps:
       - name: Setup PHP
