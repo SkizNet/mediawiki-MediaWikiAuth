@@ -5,9 +5,9 @@ namespace MediaWikiAuth;
 use BadMethodCallException;
 use Job;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Title\Title;
+use MediaWiki\User\User;
 use MWException;
-use Title;
-use User;
 
 class PopulateImportedWatchlistJob extends Job {
 	/**

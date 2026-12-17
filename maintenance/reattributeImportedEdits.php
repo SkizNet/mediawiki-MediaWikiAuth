@@ -3,7 +3,7 @@
 namespace MediaWikiAuth;
 
 use Maintenance;
-use User;
+use MediaWiki\User\User;
 
 if ( getenv( 'MW_INSTALL_PATH' ) ) {
 	$IP = getenv( 'MW_INSTALL_PATH' );

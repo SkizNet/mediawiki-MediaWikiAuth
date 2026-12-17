@@ -4,8 +4,8 @@ namespace MediaWikiAuth;
 
 use BadMethodCallException;
 use Job;
-use Title;
-use User;
+use MediaWiki\Title\Title;
+use MediaWiki\User\User;
 
 class ReattributeImportedEditsJob extends Job {
 	/**
